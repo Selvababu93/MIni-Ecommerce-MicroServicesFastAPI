@@ -1,0 +1,5 @@
+fastapi[standard]
+redis-om
+dotenv
+requests
+uvicorn
